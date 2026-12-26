@@ -124,11 +124,9 @@ Guru Nanak College of Arts and Science, Chennai
 
 <div align="center">
 
-<div align="left">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/><br>
 
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=400" alt="Most Used Languages"/>
-</div><br/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/><br/>
 
 <img height="165" src="https://streak-stats.demolab.com?user=P-Logeshwaran&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
