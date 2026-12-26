@@ -1,42 +1,149 @@
-# Hi, I'm Logeshwaran P 👋
+
+<!-- ================= HEADER ================= -->
+
+<div align="center">
+
+# 👋 Hi, I'm **Logeshwaran P**
 
 ### Aspiring Full-Stack Developer | B.Sc. Computer Science Student
 
-I'm a Computer Science student at Guru Nanak College of Arts and Science, Chennai, interested in software development, web technologies and cloud computing.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Python+%7C+Flask+%7C+MySQL;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
 
-I enjoy learning new technologies, developing practical projects and continuously improving my programming skills.
+<br/>
+
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ================= ABOUT ================= -->
+
+## 👨‍💻 About Me
+
+I'm a **B.Sc. Computer Science student** at Guru Nanak College of Arts and Science, Chennai, with an interest in software development, web technologies and cloud computing.
+
+- 🎓 Pursuing B.Sc. Computer Science (2024–2027).
+- 💻 Interested in Full-Stack Web Application Development.
+- 🚀 Completed a project-based internship at Chennai Softech.
+- 🌱 Continuously learning and improving my development skills.
+- 🤝 Student Placement Coordinator – Department of Computer Science.
+- 📢 Technical & Social Media Coordinator – Entrepreneurial Development Cell.
+
+I enjoy exploring technologies, developing practical applications and learning through hands-on projects.
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+</p>
+
+### Backend & Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flask,mysql" />
+</p>
+
+### Tools & Development Environment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+<!-- ================= EDUCATION ================= -->
 
 ## 🎓 Education
-- B.Sc. Computer Science
-- Guru Nanak College of Arts and Science, Chennai
-- 2024 – 2027
-- CGPA: 9.28/10 (up to Semester 5)
 
-## 💻 Technical Skills
+**Bachelor of Science – Computer Science**
 
-- **Programming:** C, C++, Java, Python
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Backend:** Python Flask
-- **Database:** MySQL
+Guru Nanak College of Arts and Science, Chennai
+
+📅 2024 – 2027
+
+🏆 CGPA: **9.28 / 10** (Up to Semester 5)
+
+---
+
+<!-- ================= EXPERIENCE ================= -->
+
+## 💼 Experience
+
+**Full Stack Application Development – Project-Based Internship**
+
+Chennai Softech | May 2026 – June 2026
+
+- Collaborated with a teammate to develop a Bank Assistance Ticket Management System.
+- Gained practical exposure to Python backend API development.
+- Participated in application development and final project presentation.
+
+---
+
+<!-- ================= CERTIFICATIONS ================= -->
 
 ## 📜 Certifications
 
-- NPTEL – Cloud Computing (Elite + Silver)
-- NPTEL – Python for Data Science (Elite)
-- Wadhwani – Employability Skills
-- NEON – Advanced Diploma in Computer Applications
+- 🥈 **NPTEL – Cloud Computing** | Elite + Silver
+- 🏅 **NPTEL – Python for Data Science** | Elite
+- 📘 **Wadhwani – Employability Skills / Job Ready Programme**
+- 📗 **NEON Computer Education – Advanced Diploma in Computer Applications (ADCA)**
 
-## 🤝 Experience & Activities
+---
 
-- Project-based Full Stack Application Development Internship
-  – Chennai Softech
-- Student Placement Coordinator
-  – Department of Computer Science
-- Technical & Social Media Coordinator
-  – Entrepreneurial Development Cell
+<!-- ================= GITHUB STATS ================= -->
 
-## 🔗 Connect With Me
+## 📊 GitHub Statistics
 
-- LinkedIn: www.linkedin.com/in/logeshwaran-p-474b06400
+<div align="center">
 
-- Email: p.logeshwaran2007@gmail.com
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=P-Logeshwaran&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="www.linkedin.com/in/logeshwaran-p-474b06400">
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:p.logeshwaran2007@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<br/><br/>
+
+### 💡 Learning today, building tomorrow.
+
+**Thanks for visiting my profile!** 😊
+
+</div>
