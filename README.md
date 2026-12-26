@@ -1,28 +1,24 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-# 👋 Hi, I'm **Logeshwaran P**
+# 👋 Hey, I'm <span>Logeshwaran P</span>
 
 ### Aspiring Full-Stack Developer | B.Sc. Computer Science Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Python+%7C+Flask+%7C+MySQL;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Full-Stack+Developer;Python+%7C+Flask+%7C+MySQL;Passionate+About+Web+Development;Always+Learning+Something+New" alt="Typing SVG" />
 
 <br/>
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="www.linkedin.com/in/logeshwaran-p-474b06400">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:p.logeshwaran2007@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" />
 
 </div>
-
----
-
-<!-- ================= ABOUT ================= -->
 
 ## 👨‍💻 About Me
 
@@ -31,45 +27,41 @@ I'm a **B.Sc. Computer Science student** at Guru Nanak College of Arts and Scien
 - 🎓 Pursuing B.Sc. Computer Science (2024–2027).
 - 💻 Interested in Full-Stack Web Application Development.
 - 🚀 Completed a project-based internship at Chennai Softech.
-- 🌱 Continuously learning and improving my development skills.
+- 🌱 Continuously learning and improving my technical skills.
 - 🤝 Student Placement Coordinator – Department of Computer Science.
 - 📢 Technical & Social Media Coordinator – Entrepreneurial Development Cell.
 
-I enjoy exploring technologies, developing practical applications and learning through hands-on projects.
+I enjoy exploring technologies, developing practical applications and learning through hands-on experience.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
 </p>
 
 ### Frontend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
 </p>
 
 ### Backend & Database
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flask,mysql" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=flask,mysql" />
 </p>
 
-### Tools & Development Environment
+### Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
-
-<!-- ================= EDUCATION ================= -->
 
 ## 🎓 Education
 
@@ -83,42 +75,48 @@ Guru Nanak College of Arts and Science, Chennai
 
 ---
 
-<!-- ================= EXPERIENCE ================= -->
-
-## 💼 Experience
+## 💼 Internship Experience
 
 **Full Stack Application Development – Project-Based Internship**
 
-Chennai Softech | May 2026 – June 2026
+**Chennai Softech** | May 2026 – June 2026
 
 - Collaborated with a teammate to develop a Bank Assistance Ticket Management System.
 - Gained practical exposure to Python backend API development.
-- Participated in application development and final project presentation.
+- Participated in application development, teamwork and final project presentation.
 
 ---
 
-<!-- ================= CERTIFICATIONS ================= -->
+## 🏅 Certifications
 
-## 📜 Certifications
-
-- 🥈 **NPTEL – Cloud Computing** | Elite + Silver
-- 🏅 **NPTEL – Python for Data Science** | Elite
-- 📘 **Wadhwani – Employability Skills / Job Ready Programme**
-- 📗 **NEON Computer Education – Advanced Diploma in Computer Applications (ADCA)**
+| Certification | Achievement |
+|---|---|
+| NPTEL – Cloud Computing | Elite + Silver |
+| NPTEL – Python for Data Science | Elite |
+| Wadhwani – Employability Skills / Job Ready Programme | Completed |
+| NEON – Advanced Diploma in Computer Applications | 82% · A+ |
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+## 🤝 Leadership & Activities
+
+- **Student Placement Coordinator** – Department of Computer Science (2024–Present)
+- **Technical & Social Media Coordinator** – Entrepreneurial Development Cell (2026–Present)
+- **Executive Member** – Department of Computer Science (2025–2026)
+
+Through these responsibilities, I've developed communication, teamwork, coordination and organisational skills.
+
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=P-Logeshwaran&theme=tokyonight&hide_border=true" />
 
@@ -126,24 +124,24 @@ Chennai Softech | May 2026 – June 2026
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
 <div align="center">
 
 <a href="www.linkedin.com/in/logeshwaran-p-474b06400">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-My%20Profile-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="mailto:p.logeshwaran2007@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" />
+<img src="https://img.shields.io/badge/Gmail-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail" />
 </a>
 
 <br/><br/>
 
-### 💡 Learning today, building tomorrow.
+### 💡 Learning Today. Building Tomorrow.
 
-**Thanks for visiting my profile!** 😊
+**Thanks for visiting my GitHub profile!** ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
 
 </div>
