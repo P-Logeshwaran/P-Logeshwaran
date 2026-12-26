@@ -122,11 +122,11 @@ Guru Nanak College of Arts and Science, Chennai
 
 ## 📊 GitHub Statistics
 
-<div align="left">
+<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=P-Logeshwaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=P-Logeshwaran&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/>
 
@@ -157,3 +157,7 @@ Guru Nanak College of Arts and Science, Chennai
 **Thanks for visiting my profile!** 😊
 
 </div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:7AA2F7&height=100&section=footer" width="100%" alt="Footer"/>
+</p>
