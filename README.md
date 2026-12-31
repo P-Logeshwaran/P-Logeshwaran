@@ -11,13 +11,6 @@
 
 <br/>
 
-<a href="www.linkedin.com/in/logeshwaran-p-474b06400">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:p.logeshwaran2007@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
 </div>
 
 ---
@@ -138,15 +131,6 @@ Guru Nanak College of Arts and Science, Chennai
 
 ## 🌐 Connect With Me
 
-<div align="center">
-
-<a href="www.linkedin.com/in/logeshwaran-p-474b06400">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:p.logeshwaran2007@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
 <br/><br/>
 
