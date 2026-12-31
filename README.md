@@ -130,6 +130,7 @@ Guru Nanak College of Arts and Science, Chennai
 <!-- ================= CONNECT ================= -->
 
 
+<div align="center">
 
 ### 💡 Learning today, building tomorrow.
 
